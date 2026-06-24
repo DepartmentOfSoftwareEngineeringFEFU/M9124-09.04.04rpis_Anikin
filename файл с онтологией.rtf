@@ -1,0 +1,48 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2869
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\froman\fcharset0 Times-Roman;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11440\viewh11760\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf0 \expnd0\expndtw0\kerning0
+\uc0\u1057 \u1086 \u1088 \u1090  Log: \{\}N\
+\uc0\u1057 \u1086 \u1088 \u1090  logId: (Log -> I[1,\u8734 ))\
+\uc0\u1057 \u1086 \u1088 \u1090  relatedTransaction: (Log -> Transaction)\
+\uc0\u1057 \u1086 \u1088 \u1090  message: (Log -> N)\
+\uc0\u1057 \u1086 \u1088 \u1090  logTime: (Log -> Time)\
+\
+\uc0\u1057 \u1086 \u1088 \u1090  Time: N\
+\uc0\u1057 \u1086 \u1088 \u1090  timestampValue: (Time -> I[0,\u8734 ))\
+\
+\uc0\u1057 \u1086 \u1088 \u1090  Category: \{Food, Transfer, Salary, Shopping\}\
+\uc0\u1057 \u1086 \u1088 \u1090  Status: \{Pending, Completed, Failed\}\
+\
+\uc0\u1057 \u1086 \u1088 \u1090  Transaction: \{\}N\
+\uc0\u1057 \u1086 \u1088 \u1090  transactionId: (Transaction -> I[1,\u8734 ))\
+\uc0\u1057 \u1086 \u1088 \u1090  fromBill: (Transaction -> Bill)\
+\uc0\u1057 \u1086 \u1088 \u1090  toBill: (Transaction -> Bill)\
+\uc0\u1057 \u1086 \u1088 \u1090  amount: (Transaction -> R[0,\u8734 ))\
+\uc0\u1057 \u1086 \u1088 \u1090  currency: (Transaction -> Currency)\
+\uc0\u1057 \u1086 \u1088 \u1090  category: (Transaction -> Category)\
+\uc0\u1057 \u1086 \u1088 \u1090  status: (Transaction -> Status)\
+\uc0\u1057 \u1086 \u1088 \u1090  timestamp: (Transaction -> Time)\
+\
+\uc0\u1057 \u1086 \u1088 \u1090  Currency: \{USD, EUR, SEK\}\
+\uc0\u1057 \u1086 \u1088 \u1090  exchangeRate: (Currency -> R(0,\u8734 ))\
+\
+\uc0\u1057 \u1086 \u1088 \u1090  Bill: \{\}N\
+\uc0\u1057 \u1086 \u1088 \u1090  billId: (Bill -> I[1,\u8734 ))\
+\uc0\u1057 \u1086 \u1088 \u1090  owner: (Bill -> User)\
+\uc0\u1057 \u1086 \u1088 \u1090  balance: (Bill -> R[0,\u8734 ))\
+\uc0\u1057 \u1086 \u1088 \u1090  currency: (Bill -> Currency)\
+\
+\uc0\u1057 \u1086 \u1088 \u1090  Role: \{Admin, Client, Auditor\}\
+\
+\uc0\u1057 \u1086 \u1088 \u1090  User: \{\}N\
+\uc0\u1057 \u1086 \u1088 \u1090  userId: (User -> I[1,\u8734 ))\
+\uc0\u1057 \u1086 \u1088 \u1090  userName: (User -> N)\
+\uc0\u1057 \u1086 \u1088 \u1090  age: (User -> I[14,150])\
+\uc0\u1057 \u1086 \u1088 \u1090  role: (User -> Role)\
+\uc0\u1057 \u1086 \u1088 \u1090  bills: (User -> \{\}Bill)}
